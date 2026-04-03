@@ -45,7 +45,7 @@ export function Experience() {
                     </div>
                     <h2 className="text-3xl md:text-4xl font-bold tracking-tight">Work Experience</h2>
                     <p className="text-muted-foreground text-sm max-w-[450px]">
-                        A brief history of my professional background and the expertise I've gained along the way.
+                        A brief history of my professional background and the expertise I&apos;ve gained along the way.
                     </p>
                 </div>
 

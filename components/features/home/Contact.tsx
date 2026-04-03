@@ -1,8 +1,7 @@
 import { Button } from "@/components/ui/button";
-import { Mail, MessageSquare, ArrowUpRight, Send } from "lucide-react";
+import { MessageSquare, ArrowUpRight, Send } from "lucide-react";
 import { Section } from "@/components/common/Section";
 import Link from "next/link";
-import { cn } from "@/lib/utils";
 
 export function Contact() {
     return (
@@ -25,7 +24,7 @@ export function Contact() {
 
                         <div className="space-y-4">
                             <h2 className="text-4xl md:text-6xl font-black tracking-tight bg-gradient-to-b from-foreground to-foreground/70 bg-clip-text text-transparent">
-                                Let's Build Something <br /> 
+                                Let&apos;s Build Something <br /> 
                                 <span className="text-primary">Extraordinary.</span>
                             </h2>
                             <p className="max-w-[550px] mx-auto text-muted-foreground text-base md:text-lg leading-relaxed">

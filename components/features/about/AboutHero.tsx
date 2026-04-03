@@ -25,7 +25,7 @@ export function AboutHero() {
                                 <span className="text-primary">Excellence</span>
                             </h1>
                             <p className="max-w-[600px] text-muted-foreground text-lg sm:text-xl leading-relaxed">
-                                I'm a passionate developer driven by the challenge of creating efficient, scalable, and user-friendly web applications. My approach combines technical logic with creative design to solve real-world problems.
+                                I&apos;m a passionate developer driven by the challenge of creating efficient, scalable, and user-friendly web applications. My approach combines technical logic with creative design to solve real-world problems.
                             </p>
                         </div>
                     </div>
